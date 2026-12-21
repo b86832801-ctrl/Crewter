@@ -1,0 +1,6 @@
+{
+  "name": "CREW",
+  "description": "A modern social video and Shorts platform with a free creator CREW membership system, live notifications, dark and light modes, and interactive creator profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
